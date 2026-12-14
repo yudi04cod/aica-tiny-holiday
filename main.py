@@ -7,6 +7,8 @@ Writes one deterministic line (max 140 characters) to
 import os
 import sys
 
+# Deterministic by design: no randomness, no network, no clock reads.
+
 LINE = "International Leftover Day: eat yesterday's food standing in front of the open fridge like it just premiered."
 MAX_CHARS = 140
 
