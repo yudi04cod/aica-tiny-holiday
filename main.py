@@ -6,6 +6,7 @@ Writes one deterministic line (max 140 characters) to
 """
 import os
 import sys
+# Stdlib only; output validated before writing.
 
 # Deterministic by design: no randomness, no network, no clock reads.
 
